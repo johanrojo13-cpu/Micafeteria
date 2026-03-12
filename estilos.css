@@ -1,0 +1,218 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ol, ul {
+    padding-left: 40px;
+}
+
+@font-face {
+    font-family: "CinzelDecorativeBold";
+    src: url(../fonts/CinzelDecorativeBold.otf);
+}
+
+
+.titulo2 {
+    color: crimson;
+    font-size: 40px;
+    font-family: CinzelDecorativeBold;
+    text-shadow: 10px 10px 10px rgba(0, 0, 0, 0.4);
+}
+
+.banner1 {
+    position: relative;
+    background-image: url("../img/Bannercafeteria.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 550px;
+    display: flex;
+    align-items: left;
+    justify-content: center;
+    text-align: justify;
+    color: tomato;
+    font-size: 50px;
+    font-weight: bold;
+ }
+.banner1::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+
+
+.div2 {
+    background-image: url("../img/Banner2cafe.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 300px;
+    text-decoration: none;
+    display: flex;
+    align-items: right;
+    justify-content: flex-end;
+    gap: 40px;
+
+    color: white;
+    font-size: 30px;
+    font-family: CinzelDecorativeBold;
+    font-weight: 500;
+}
+
+
+.divproducts {
+    color: chocolate;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 22px;
+    text-align: center;
+}
+
+.contenedor {
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+}
+
+.menu {
+    list-style: none;
+    padding: 0;
+}
+
+.titulo-menu {
+    font-size: 35px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: thistle;
+    margin-bottom: 15px;
+}
+
+.menu li {
+    font-size: 18px;
+    margin: 6px 0;
+    list-style: circle;
+}
+
+.fondomenu {
+    background-image: url("../img/BannerProductos.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 600px;
+    display: flex;
+    align-items: last flex-start;
+    justify-content: center;
+    color: black;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: CinzelDecorativeBold;
+    font-weight: 500px;
+}
+.banner1::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.2);
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family:Georgia, 'Times New Roman', Times, serif ;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+th {
+    background-color: #5a2d0c; 
+    color: white;
+    padding: 20px;
+    font-size: 18px;
+    text-transform: uppercase;
+}
+
+td {
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background-color: #e3c9b0;
+    transition: 0.5s;
+}
+
+
+
+.contacto{
+    background-image: url("../img/bannercontactenos.png");
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+
+    display: flex;
+    align-items: right;
+    justify-content: flex-end;
+    gap: 50px;
+
+    color: white;
+    font-size: 25px;
+    font-family: CinzelDecorativeBold;
+    font-weight: 500;  
+}
+
+
+
+
+.footer {
+    background-color: #3b1f0e;
+    color: white;
+    padding: 50px 10% 10px;
+    font-family: Arial, sans-serif;
+}
+
+/* contenedor columnas */
+.footer-contenedor {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+/* columnas */
+.footer-col {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-col h3 {
+    color: gold;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.footer-col p,
+.footer-col a {
+    font-size: 15px;
+    color: #ddd;
+    text-decoration: none;
+    line-height: 1.6;
+}
+
+.footer-col a:hover {
+    color: gold;
+}
+
+.footer-copy {
+    text-align: center;
+    border-top: 1px solid #555;
+    margin-top: 30px;
+    padding-top: 10px;
+    font-size: 14px;
+    color: #aaa;
+}
